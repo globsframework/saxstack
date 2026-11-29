@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to AI coding agents (Claude Code, Codex, Vibe, …) when working with code in this repository.
 
 ## Scope
 
@@ -9,7 +9,7 @@ the globsframework workspace: **zero runtime dependencies**, only the JDK's `org
 JUnit 4 for tests, Java 17 source/target (older than the rest of the workspace). It knows nothing about
 `Glob`/`GlobType` — `globs-xml`, `globs-db` and `globsframework` depend on it, so any change to `XmlNode`,
 `XmlTag`, `XmlNodeBuilder` or `Filter` ripples into those repos and must be propagated by `mvn install` +
-version bump there (see the workspace `CLAUDE.md` one directory up).
+version bump there (see the workspace `AGENTS.md` one directory up).
 
 ## Build & test
 
